@@ -1,0 +1,10 @@
+roll,course_code,semester,status
+BSAI-23-001,CS101,Winter2026,enrolled
+BSAI-23-002,CS101,Winter2026,enrolled
+BSAI-23-003,CS101,Winter2026,enrolled
+BSAI-23-001,CS102,Summer2026,enrolled
+BSAI-23-002,CS102,Summer2026,enrolled
+BSAI-23-004,CS102,Summer2026,enrolled
+BSAI-23-005,MT101,Winter2026,enrolled
+BSAI-23-002,AI201,Summer2026,enrolled
+BSAI-23-006,CS101,Winter2026,dropped

@@ -1,0 +1,6 @@
+code,title,credits,seats,prereq
+CS101,Intro to Programming,3,3,NONE
+CS102,Programming Fundamentals,4,4,CS101
+CS201,Data Structures,4,2,CS102
+MT101,Calculus I,3,5,NONE
+AI201,Intro to AI,3,3,CS102

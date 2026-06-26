@@ -1,0 +1,9 @@
+roll,name,dept,cgpa,status
+BSAI-23-001,Ayan Mirza,AI,3.65,active
+BSAI-23-002,Noor Fatima,AI,3.92,active
+BSAI-23-003,Rayyan Malik,DS,2.85,active
+BSAI-23-004,Maham Tariq,AI,3.40,active
+BSAI-23-005,Danish Iqbal,CS,2.10,active
+BSAI-23-006,Hiba Khan,DS,3.78,active
+BSAI-23-007,Saad Raza,AI,1.95,inactive
+BSAI-23-008,Iqra Noor,CS,3.15,active

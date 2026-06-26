@@ -1,0 +1,5 @@
+roll,course_code,semester,quiz,asgn,mid,final,total,grade
+BSAI-23-001,CS101,Winter2026,85,90,35,55,86.50,A
+BSAI-23-002,CS101,Winter2026,95,88,38,58,91.40,A
+BSAI-23-003,CS101,Winter2026,60,55,20,30,38.00,F
+BSAI-23-005,MT101,Winter2026,70,65,28,40,52.30,D
